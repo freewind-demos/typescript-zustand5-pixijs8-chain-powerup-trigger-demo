@@ -1,0 +1,20 @@
+{
+  "name": "typescript-zustand5-pixijs8-chain-powerup-trigger-demo",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "pixi.js": "^8.6.6",
+    "zustand": "^5.0.3",
+    "gsap": "^3.12.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.2.1"
+  }
+}
