@@ -90,7 +90,6 @@ export const useGameStore = create<GameState>((set, get) => ({
 
     // Find if any powerups are in the match or adjacent
     const triggeredPowerups: { x: number; y: number }[] = []
-    const matchSet = new Set(cells.map(c => `${c.x},${c.y}`))
 
     for (const cell of cells) {
       // Check adjacent cells for powerups
